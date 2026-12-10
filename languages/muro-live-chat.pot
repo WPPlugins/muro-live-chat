@@ -1,0 +1,172 @@
+# Copyright (C) 2026 muro
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-09T14:46:52+00:00\n"
+"Project-Id-Version: muro Live Chat 1.2.0\n"
+"Report-Msgid-Bugs-To: https://muro.chat/support\n"
+"X-Domain: muro-live-chat\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: muro-live-chat.php:3
+#: muro-live-chat.php:166
+#: muro-live-chat.php:167
+#: muro-live-chat.php:353
+msgid "muro Live Chat"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: muro-live-chat.php:4
+msgid "https://muro.chat/docs/install/wordpress"
+msgstr ""
+
+#. Description of the plugin
+#: muro-live-chat.php:5
+msgid "Live chat for your site, answered from one inbox for all your sites. Paste your widget ID, or connect with a muro API key."
+msgstr ""
+
+#. Author of the plugin
+#: muro-live-chat.php:9
+msgid "muro"
+msgstr ""
+
+#. Author URI of the plugin
+#: muro-live-chat.php:10
+msgid "https://muro.chat"
+msgstr ""
+
+#: muro-live-chat.php:113
+msgid "That does not look like a widget ID. It starts with wgt_ and is shown in your muro dashboard, under Sites."
+msgstr ""
+
+#: muro-live-chat.php:183
+msgid "Settings"
+msgstr ""
+
+#: muro-live-chat.php:209
+msgid "Paste an API key first."
+msgstr ""
+
+#: muro-live-chat.php:211
+msgid "Could not reach muro.chat. Check that your server can make outgoing HTTPS requests."
+msgstr ""
+
+#: muro-live-chat.php:213
+msgid "muro did not accept this API key. Create one in your muro dashboard: Settings, API keys."
+msgstr ""
+
+#: muro-live-chat.php:215
+msgid "API keys need a paid muro plan. Paste the widget ID above instead: it works on every plan, Free included."
+msgstr ""
+
+#: muro-live-chat.php:217
+msgid "Your muro plan has no room for another site. Upgrade it, or remove a site, then connect again."
+msgstr ""
+
+#: muro-live-chat.php:219
+msgid "This site is not in your muro workspace and the key cannot add sites. Add the site in muro first, or use a key with write access."
+msgstr ""
+
+#: muro-live-chat.php:221
+msgid "muro returned no widget ID."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: muro-live-chat.php:225
+#, php-format
+msgid "muro answered with an unexpected status (%d). Try again in a minute."
+msgstr ""
+
+#: muro-live-chat.php:229
+msgid "Something went wrong. Try again in a minute."
+msgstr ""
+
+#: muro-live-chat.php:311
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: muro-live-chat.php:358
+msgid "Connected. The chat is now on every page of this site."
+msgstr ""
+
+#. translators: %s: widget ID
+#: muro-live-chat.php:366
+#, php-format
+msgid "The chat is live on every page, with widget %s. Open your site in a private window to see it; clear your page cache first if you use one."
+msgstr ""
+
+#: muro-live-chat.php:372
+msgid "The chat is switched off: visitors do not see it. Tick \"Show the chat\" below and save to turn it back on."
+msgstr ""
+
+#: muro-live-chat.php:374
+msgid "The chat is not set up yet. Paste the widget ID of this site, or connect with a muro API key."
+msgstr ""
+
+#: muro-live-chat.php:378
+msgid "Open muro inbox"
+msgstr ""
+
+#: muro-live-chat.php:379
+msgid "Check the install in muro"
+msgstr ""
+
+#: muro-live-chat.php:382
+#: muro-live-chat.php:389
+msgid "Widget ID"
+msgstr ""
+
+#: muro-live-chat.php:383
+msgid "In your muro dashboard: Sites, then this site, then Install. It starts with wgt_."
+msgstr ""
+
+#: muro-live-chat.php:402
+msgid "Leave it empty and save to remove the chat from the site."
+msgstr ""
+
+#: muro-live-chat.php:406
+msgid "Visibility"
+msgstr ""
+
+#: muro-live-chat.php:416
+msgid "Show the chat on the public pages of this site"
+msgstr ""
+
+#: muro-live-chat.php:418
+msgid "Untick to hide the chat for a while without losing the widget ID."
+msgstr ""
+
+#: muro-live-chat.php:425
+msgid "Or connect with an API key"
+msgstr ""
+
+#. translators: %s: this site's domain
+#: muro-live-chat.php:430
+#, php-format
+msgid "Paste a muro API key: the plugin finds %s in your workspace, or adds it, and saves its widget ID. The key itself is not stored."
+msgstr ""
+
+#: muro-live-chat.php:440
+msgid "API key"
+msgstr ""
+
+#: muro-live-chat.php:443
+msgid "Create one in muro: Settings, API keys. API keys come with the paid plans."
+msgstr ""
+
+#: muro-live-chat.php:447
+msgid "Connect"
+msgstr ""
+
+#. translators: %s: link to muro.chat
+#: muro-live-chat.php:455
+#, php-format
+msgid "No muro account yet? Create one at %s and add this site. One site is free."
+msgstr ""
